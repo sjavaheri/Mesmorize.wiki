@@ -40,6 +40,6 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 ### Tasks 
 
-- T1 - setup the file structure and the spring boot method level security for accounts
+- T1 - setup the file structure and the spring boot method level security, including a login system for accounts
 
 ### Features
