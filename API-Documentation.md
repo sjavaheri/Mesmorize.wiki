@@ -1,4 +1,4 @@
-Behold: our API documentation! Click on each endpoint to see more information. All API documenation follows the following format: 
+Behold: our API documentation! 📚  Click on each endpoint to see more information. All API documenation follows the following format: 
 
 ## Class Name
 
