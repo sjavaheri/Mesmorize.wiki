@@ -13,7 +13,7 @@ Welcome to the Mesmorize wiki! Here you can find all the details about our proje
 
 ## How to Contribute 🧠 💻 
 
-- We keep track of features and tasks we would like to implement on [this]() wiki page. Feel free to pull a feature or add one that has not been assigned!
+- We keep track of features and tasks we would like to implement on [this](https://github.com/sjavaheri/Mesmorize/wiki/Features) wiki page. Feel free to pull a feature or add one that has not been assigned!
     - Features are specific functionalities of the app, labelled F(number), eg. F1
     - Tasks are more general - code or setup that is required for all features to work. They are labelled T(number), eg. T1
     - For this project, we will unit test repository and service methods, but integration tests will be done with Postman
