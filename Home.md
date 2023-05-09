@@ -1,8 +1,8 @@
 ## Welcome! 🎈 🪂 
 
 Welcome to the Mesmorize wiki! Here you can find all the details about our project, and how to contribute to it. This is a simple and short project, so we came up with our own organization system to keep things simple and fast!
-- See our Domain Model [here]()
-- See our API Documentation [here]()
+- See our Domain Model [here](https://github.com/sjavaheri/Mesmorize/wiki/Domain-Model)
+- See our API Documentation [here](https://github.com/sjavaheri/Mesmorize/wiki/API-Documentation)
 - See the features we plan to implement [here]()
 
 ## Tech Stack 👨‍💻 👩‍💻 
