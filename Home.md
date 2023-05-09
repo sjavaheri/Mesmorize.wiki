@@ -7,7 +7,7 @@ Welcome to the Mesmorize wiki! Here you can find all the details about our proje
 
 ## Tech Stack 👨‍💻 👩‍💻 
 
-- Backend: Java, Spring Boot with method level security at all API endpoints (OAuth2). Domain model available [here]()
+- Backend: Java, Spring Boot with method level security at all API endpoints (OAuth2)
 - Frontend: Angular
 - CI with GitHub Actions
 
@@ -19,7 +19,7 @@ Welcome to the Mesmorize wiki! Here you can find all the details about our proje
     - For this project, we will unit test repository and service methods, but integration tests will be done with Postman
 
 - Every feature or task has an associated issue. Everyone works on a feature or task within a specific branch 🌲 
-    - Issue Names have the format: #FeatureOrTaskNumber - Description of issue. Eg. "T1 - "
+    - Issue Names have the format: #FeatureOrTaskNumber - Description of issue. Eg. "T1 - setup the file structure and spring boot method level security, including a login system for accounts"
     - Branch names contain the number of the feature or task you are working on only, eg. F3 if its feature number 3, or T(taskNumber), eg. T1 if it is task number 1
     - Commits within a branch are linked to the issue they address and have the format: "#IssueNumber - Description of progress 😄"
 
