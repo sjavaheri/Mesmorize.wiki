@@ -1,6 +1,6 @@
 Behold: our API documentation! 📚  Click on each endpoint to see more information. All API documenation follows the following format: 
 
-## Class Name
+## Class Name 🏛️ 
 
 <details> 
 <summary> <b> GET/POST/PUT/DELETE: </b> /pathToEndpoint </summary>
