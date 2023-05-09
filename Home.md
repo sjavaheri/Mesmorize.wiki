@@ -11,7 +11,7 @@ Welcome to the Mesmorize wiki! Here you can find all the details about our proje
 - Frontend: Angular
 - CI with GitHub Actions
 
-## Development Process 🧠 💻 
+## How to Contribute 🧠 💻 
 
 - We keep track of features and tasks we would like to implement on [this]() wiki page. Feel free to pull a feature or add one that has not been assigned!
     - Features are specific functionalities of the app, labelled F(number), eg. F1
