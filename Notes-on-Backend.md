@@ -2,7 +2,7 @@
 
 This project uses Util classes to avoid repeated code and make methods as easy and succinct as possible! Find out what util methods are available here
 
-### Database Util
+### Database Util 🔩 
 
 This class contains a method to clear the database for testing, as well as methods to create and save every object type to the database. Feel free to add more to it and document them here!
 
@@ -13,7 +13,7 @@ This class contains a method to clear the database for testing, as well as metho
 - createAndSaveSource
 - createAndSavePracticeSession
 
-## Exception Handling 🔋 
+## Exception Handling 🪚 
 
 Our Application uses Springs Global exception handler to throw a custom exception called a GlobalException. This exception contains both a message and an Http Status. The exception is used as follows: 
 
