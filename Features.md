@@ -16,14 +16,16 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - F1 - implement and unit test the service method to create an account (Shidan)
 - F2 - implement the controller that exposes the endpoint to create an account (Shidan)
 
-#### Items
-
-
 #### Themes
 
 #### Sources
 
 #### Practice Sessions
+
+#### Items
+
+
+
 
 
 
