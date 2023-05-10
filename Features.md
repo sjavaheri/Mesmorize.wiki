@@ -7,8 +7,6 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 ### Tasks 
  
-- T4 - setup CI with GitHub Actions (Shidan)
-
 ### Features
 
 #### Accounts
@@ -44,5 +42,6 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - T1 - setup the file structure and spring boot method level security, including a login system for accounts
 - T2 - implement the domain model with JPA annotations
 - T3 - create and unit test the CRUD repositories
+- T4 - setup CI with GitHub Actions 
 
 ### Features
