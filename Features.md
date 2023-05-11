@@ -6,7 +6,9 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 ## Implement Soon 🔜 
 
 ### Tasks 
- 
+
+- T5 - setup database with initial themes (Shidan)
+
 ### Features
 
 #### Accounts
@@ -19,12 +21,12 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 #### Items
 
-
-
-
-
-
-
+- F3 - implement and unit test the service method to create an item (Shidan)
+- F4 - implement the controller that exposes the endpoint to create an item (Shidan)
+- F5 - implement and unit test the service method to filter all items by name, itemType, and theme
+- F6 - implement the controller that exposes the endpoint to filter all items by name, itemType and theme
+- F7 - implement and unit test the service method to be recommended a song that hasn't been said in a while, optionally by theme
+- F8 - implement and controller that exposes the endpoint to be recommended a song
 
 ## Implement Later ⏲️ 
 
