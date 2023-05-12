@@ -48,7 +48,7 @@ An account Dto object
 ## Theme 🏛️ 
 
 <details> 
-<summary> <b> POST: </b> /api/theme?name=""String </summary>
+<summary> <b> POST: </b> /api/theme?name="String" </summary>
 
 #### Description
 Creates a theme associated to the account sending the request
