@@ -13,6 +13,12 @@ This class contains a method to clear the database for testing, as well as metho
 - createAndSaveSource
 - createAndSavePracticeSession
 
+### DTO Util 🔩 
+
+This class contains methods to create DTO objects from their non DTO versions
+
+- convertAccountToDto
+
 ## Exception Handling 🪚 
 
 Our Application uses Springs Global exception handler to throw a custom exception called a GlobalException. This exception contains both a message and an Http Status. The exception is used as follows: 
