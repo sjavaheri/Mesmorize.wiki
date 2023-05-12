@@ -44,3 +44,20 @@ An account Dto object
 }
 ```
 </details>
+
+## Theme 🏛️ 
+
+<details> 
+<summary> <b> POST: </b> /api/theme?name=""String </summary>
+
+#### Description
+Creates a theme associated to the account sending the request
+
+#### Parameters
+```name``` a url parameter, the name of the string
+
+#### Return Values
+
+A response entity with a String confirmation message of creation
+
+</details>
