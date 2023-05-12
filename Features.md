@@ -7,8 +7,6 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 ### Tasks 
 
-- T5 - setup database with initial themes and setup database with a few initial themes, and implement service and controller for creating themes (Shidan)
-
 ### Features
 
 #### Accounts
@@ -42,6 +40,8 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - T2 - implement the domain model with JPA annotations
 - T3 - create and unit test the CRUD repositories
 - T4 - setup CI with GitHub Actions 
+- T5 - setup database with initial themes and setup database with a few initial themes, and implement service and controller for creating themes 
+
 
 ### Features
 
