@@ -1,13 +1,13 @@
 Behold: The features and tasks we plan on implementing! This is a simple and flexible project, so we have divided them into two categories: implement soon, and implement later 😄. Features and tasks that are already implemented are documented as well. Only features we will implement soon are identified with unique IDs. 
 
-- Next Task Id: T5
-- Next Feature Id : F3
+- Next Task Id: T6
+- Next Feature Id : F9
 
 ## Implement Soon 🔜 
 
 ### Tasks 
 
-- T5 - setup database with initial themes (Shidan)
+- T5 - setup database with initial themes and setup database with a few initial themes, and implement service and controller for creating themes
 
 ### Features
 
