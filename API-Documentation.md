@@ -22,3 +22,25 @@ Description of what endpoint does
 ```
 </details>
 
+## Account 🏛️ 
+
+<details> 
+<summary> <b> POST: </b> /api/account </summary>
+
+#### Description
+Allows a user to create an account. Must be logged in with an account with Authority 'Server' to access it.
+
+#### Parameters
+```AccoutDto``` the account DTO object
+
+#### Return Values
+An account Dto object
+```json
+{
+    "username": "String",
+    "password": "String",
+    "firstname": "String",
+    "lastname": "String"
+}
+```
+</details>
