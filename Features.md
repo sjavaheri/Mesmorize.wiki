@@ -1,11 +1,13 @@
 Behold: The features and tasks we plan on implementing! This is a simple and flexible project, so we have divided them into two categories: implement soon, and implement later 😄. Features and tasks that are already implemented are documented as well. Only features we will implement soon are identified with unique IDs. 
 
-- Next Task Id: T6
+- Next Task Id: T7
 - Next Feature Id : F9
 
 ## Implement Soon 🔜 
 
 ### Tasks 
+
+- T6 - Setup the frontend structure with Angular (Zarine and Shidan)
 
 ### Features
 
