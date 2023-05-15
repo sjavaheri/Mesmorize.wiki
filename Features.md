@@ -7,11 +7,13 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 ### Tasks 
 
-- T6 - Setup the frontend structure with Angular (Zarine and Shidan)
+- T7 - setup the frontend service to send requests to the backend with the JWT token attached in the header (Shidan)
 
 ### Features
 
 #### Accounts
+
+- F9 - create the login page and connect it to the backend (Shidan)
 
 #### Themes
 
@@ -21,8 +23,6 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 #### Items
 
-- F3 - implement and unit test the service method to create an item (Shidan)
-- F4 - implement the controller that exposes the endpoint to create an item (Shidan)
 - F5 - implement and unit test the service method to filter all items by name, itemType, and theme
 - F6 - implement the controller that exposes the endpoint to filter all items by name, itemType and theme
 - F7 - implement and unit test the service method to be recommended a song that hasn't been said in a while, optionally by theme
@@ -42,10 +42,13 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - T2 - implement the domain model with JPA annotations
 - T3 - create and unit test the CRUD repositories
 - T4 - setup CI with GitHub Actions 
-- T5 - setup database with initial themes and setup database with a few initial themes, and implement service and controller for creating themes 
+- T5 - setup database with initial accounts and setup database with a few initial themes, and implement service and controller for creating themes 
+- T6 - Setup the frontend structure with Angular 
 
 
 ### Features
 
 - F1 - implement and unit test the service method to create an account 
 - F2 - implement the controller that exposes the endpoint to create an account
+- F3 - implement and unit test the service method to create an item
+- F4 - implement the controller that exposes the endpoint to create an item 
