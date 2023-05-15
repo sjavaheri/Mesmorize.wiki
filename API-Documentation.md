@@ -22,7 +22,7 @@ Description of what endpoint does
 ```
 </details>
 
-## Account 🏛️ 
+## Account 🔒 
 
 <details> 
 <summary> <b> POST: </b> /api/account </summary>
@@ -45,7 +45,96 @@ An account Dto object
 ```
 </details>
 
-## Theme 🏛️ 
+## Item 📖 
+
+<details> 
+<summary> <b> POST: </b> /api/item </summary>
+
+#### Description
+Allows users to create an item they are trying to memorize / have already memorized
+
+#### Parameters
+```Item```  An item DTO, with only certain fields necessary
+
+```json
+{
+    "name": "String",
+    "words": "String",
+    "itemType": "ItemType",
+    "favorite": boolean,
+    "learnt": boolean,
+    "themeIds": list,
+    "source": SourceDTO { 
+        "id": "String",
+        "title": "String",
+        "description": "String",
+        "author": "String"
+    }
+}
+```
+
+#### Return Values
+An item DTO
+```json
+{
+    "name": "String",
+    "words": "String",
+    "dateCreated": "Date",
+    "itemType": "ItemType",
+    "favorite": boolean,
+    "learnt": boolean,
+    "username": "String",
+    "themeIds": list,
+    "practiceSessions": null,
+    "source": SourceDTO { 
+        "id": "String",
+        "title": "String",
+        "description": "String",
+        "author": "String"
+    }
+}
+
+
+```
+</details>
+
+
+
+
+## Login 🌀 
+
+<details> 
+<summary> <b> POST: </b> /api/login </summary>
+
+#### Description
+Returns a valid JWT token if the user is properly authenticated
+
+#### Parameters
+```AccountDTO``` An account DTO containing the account's information
+```json
+{
+    "username": "String",
+    "password": "String",
+    "firstname": "String",
+    "lastname": "String"
+}
+```
+
+
+#### Return Values
+An Account DTO 
+```json
+{
+    "username": "String",
+    "password": "",
+    "firstname": "String",
+    "lastname": "String"
+}
+```
+</details>
+
+
+## Theme 🌻 
 
 <details> 
 <summary> <b> POST: </b> /api/theme?name="String" </summary>
