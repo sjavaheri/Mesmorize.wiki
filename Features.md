@@ -11,22 +11,11 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 ### Features
 
-#### Accounts
-
-- F9 - create the login page and connect it to the backend (Shidan)
-
-#### Themes
-
-#### Sources
-
-#### Practice Sessions
-
-#### Items
-
 - F5 - implement and unit test the service method to filter all items by name, itemType, and theme
 - F6 - implement the controller that exposes the endpoint to filter all items by name, itemType and theme
 - F7 - implement and unit test the service method to be recommended a song that hasn't been said in a while, optionally by theme
 - F8 - implement and controller that exposes the endpoint to be recommended a song
+- F9 - create the login page and connect it to the backend (Shidan)
 
 ## Implement Later ⏲️ 
 
