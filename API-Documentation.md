@@ -80,6 +80,7 @@ An item DTO
     "name": "String",
     "words": "String",
     "dateCreated": "Date",
+    "dateLastRevised" : "Date",
     "itemType": "ItemType",
     "favorite": boolean,
     "learnt": boolean,
