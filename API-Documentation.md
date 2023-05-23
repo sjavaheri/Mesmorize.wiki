@@ -111,7 +111,7 @@ An item DTO
 Returns a valid JWT token if the user is properly authenticated
 
 #### Parameters
-```AccountDTO``` An account DTO containing the account's information
+```AccountDTO``` An account DTO containing the accounts username and password only
 ```json
 {
     "username": "String",
@@ -123,18 +123,30 @@ Returns a valid JWT token if the user is properly authenticated
 
 
 #### Return Values
-An Account DTO 
+A valid JWT token
+</details>
+
+<details> 
+<summary> <b> GET: </b> /api/login </summary>
+
+#### Description
+Returns an account DTO if the token the user has is valid
+
+#### Parameters
+```AccountDTO``` An account DTO containing the account's information
 ```json
 {
     "username": "String",
-    "password": "",
+    "password": null,
     "firstname": "String",
     "lastname": "String"
 }
 ```
+
+
+#### Return Values
+A valid JWT token
 </details>
-
-
 ## Theme 🌻 
 
 <details> 
