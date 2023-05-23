@@ -16,6 +16,8 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - F7 - implement and unit test the service method to be recommended a song that hasn't been said in a while, optionally by theme
 - F8 - implement and controller that exposes the endpoint to be recommended a song
 - F9 - create the login page and connect it to the backend (Shidan)
+- F10 - implement the service method to get all themes
+- F11 - implement the controller method that exposes the endpoint to get all themes
 
 ## Implement Later ⏲️ 
 
