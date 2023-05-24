@@ -27,19 +27,19 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 ### Tasks 
 
-- T1 - setup the file structure and spring boot method level security, including a login system for accounts
-- T2 - implement the domain model with JPA annotations
-- T3 - create and unit test the CRUD repositories
-- T4 - setup CI with GitHub Actions 
-- T5 - setup database with initial accounts and setup database with a few initial themes, and implement service and controller for creating themes 
-- T6 - Setup the frontend structure with Angular 
+- T1 - setup the file structure and spring boot method level security, including a login system for accounts (Shidan)
+- T2 - implement the domain model with JPA annotations (Shidan)
+- T3 - create and unit test the CRUD repositories (Shidan)
+- T4 - setup CI with GitHub Actions (Shidan)
+- T5 - setup database with initial accounts and setup database with a few initial themes, and implement service and controller for creating themes (Shidan)
+- T6 - Setup the frontend structure with Angular (Shidan)
 
 
 ### Features
 
-- F1 - implement and unit test the service method to create an account 
-- F2 - implement the controller that exposes the endpoint to create an account
-- F3 - implement and unit test the service method to create an item
-- F4 - implement the controller that exposes the endpoint to create an item 
+- F1 - implement and unit test the service method to create an account (Shidan)
+- F2 - implement the controller that exposes the endpoint to create an account (Shidan)
+- F3 - implement and unit test the service method to create an item (Shidan)
+- F4 - implement the controller that exposes the endpoint to create an item (Shidan)
 - F5 - implement and unit test the service method to filter all items by name, itemType, theme, words and favorite (Shidan)
 - F6 - implement the controller that exposes the endpoint to filter all items by name, itemType, theme, words and favorite (Shidan)
