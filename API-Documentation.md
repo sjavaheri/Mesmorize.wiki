@@ -99,8 +99,50 @@ An item DTO
 ```
 </details>
 
+<details> 
+<summary> <b> GET: </b> /api/item </summary>
+
+#### Description
+Allows users to get all the items associated with their account, and filter them appropriately
+
+#### Parameters
+```Filter```  A FilterDTO, with no feilds necessary ( all nullable ). Returns the items associated with the account that sent the request.
+
+```json
+{
+    "name": "String",
+    "itemType": "String",
+    "themeName": "String",
+    "words": "String",
+    "favorite": boolean
+}
+```
+
+#### Return Values
+An Array list of item DTOs
+```json
+{
+    "name": "String",
+    "words": "String",
+    "dateCreated": "Date",
+    "dateLastRevised" : "Date",
+    "itemType": "ItemType",
+    "favorite": boolean,
+    "learnt": boolean,
+    "username": "String",
+    "themeIds": list,
+    "practiceSessions": null,
+    "source": SourceDTO { 
+        "id": "String",
+        "title": "String",
+        "description": "String",
+        "author": "String"
+    }
+}
 
 
+```
+</details>
 
 ## Login 🌀 
 
@@ -147,6 +189,7 @@ Returns an account DTO if the token the user has is valid
 #### Return Values
 A valid JWT token
 </details>
+
 ## Theme 🌻 
 
 <details> 
