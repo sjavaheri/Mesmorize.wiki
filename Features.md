@@ -11,8 +11,7 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 
 ### Features
 
-- F7 - implement and unit test the service method to be recommended an item that hasn't been said in a while, optionally by theme and itemType (Shidan)
-- F8 - implement the controller that exposes the endpoint to be recommended an Item (Shidan)
+
 - F9 - create the login page and connect it to the backend (Shidan)
 - F10 - implement the service method to get all themes
 - F11 - implement the controller method that exposes the endpoint to get all themes
@@ -43,3 +42,5 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - F4 - implement the controller that exposes the endpoint to create an item (Shidan)
 - F5 - implement and unit test the service method to filter all items by name, itemType, theme, words and favorite (Shidan)
 - F6 - implement the controller that exposes the endpoint to filter all items by name, itemType, theme, words and favorite (Shidan)
+- F7 - implement and unit test the service method to be recommended an item that hasn't been said in a while, optionally by theme and itemType (Shidan)
+- F8 - implement the controller that exposes the endpoint to be recommended an Item (Shidan)
