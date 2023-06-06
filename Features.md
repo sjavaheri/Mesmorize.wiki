@@ -15,6 +15,8 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - F9 - create the login page and connect it to the backend (Shidan)
 - F10 - implement the service method to get all themes
 - F11 - implement the controller method that exposes the endpoint to get all themes
+- F12 - automate API documentation. Add language, chords, number of times played, and search by number of times played
+- F13 - create the service method and controller for a sing method, that increments the number of times played
 
 ## Implement Later ⏲️ 
 
