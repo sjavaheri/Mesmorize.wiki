@@ -44,4 +44,4 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - F6 - implement the controller that exposes the endpoint to filter all items by name, itemType, theme, words and favorite (Shidan)
 - F7 - implement and unit test the service method to be recommended an item that hasn't been said in a while, optionally by theme and itemType (Shidan)
 - F8 - implement the controller that exposes the endpoint to be recommended an Item (Shidan)
-- F12 - automate API documentation. Add language, chords, number of times played, and search by number of times played (Shidan)
+- F12 - automate API documentation. Add language, chords, number of times played, and filter by language (Shidan)
