@@ -1,7 +1,7 @@
 Behold: The features and tasks we plan on implementing! This is a simple and flexible project, so we have divided them into two categories: implement soon, and implement later 😄. Features and tasks that are already implemented are documented as well. Only features we will implement soon are identified with unique IDs. 
 
 - Next Task Id : T8
-- Next Feature Id : F10
+- Next Feature Id : F14
 
 ## Implement Soon 🔜 
 
@@ -14,8 +14,7 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - F9 - create the login page and connect it to the backend (Shidan)
 - F10 - implement the service method to get all themes
 - F11 - implement the controller method that exposes the endpoint to get all themes
-- F12 - automate API documentation. Add language, chords, number of times played, and search by number of times played (Shidan)
-- F13 - create the service method and controller for a sing method, that increments the number of times played
+- F13 - create the service method and controller for a sing method, that increments the number of times played. Adjust the recommend method accordingly (Shidan)
 
 ## Implement Later ⏲️ 
 
@@ -45,3 +44,4 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - F6 - implement the controller that exposes the endpoint to filter all items by name, itemType, theme, words and favorite (Shidan)
 - F7 - implement and unit test the service method to be recommended an item that hasn't been said in a while, optionally by theme and itemType (Shidan)
 - F8 - implement the controller that exposes the endpoint to be recommended an Item (Shidan)
+- F12 - automate API documentation. Add language, chords, number of times played, and search by number of times played (Shidan)
