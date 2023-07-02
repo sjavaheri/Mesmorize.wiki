@@ -3,7 +3,7 @@
 Welcome to the Mesmorize wiki! Here you can find all the details about our project, and how to contribute to it. This is a simple and short project, so we came up with our own organization system to keep things simple and fast!
 - See our Domain Model [here](https://github.com/sjavaheri/Mesmorize/wiki/Domain-Model). We started super simple, so this may change a lot!!
 - See the features we plan to implement [here](https://github.com/sjavaheri/Mesmorize/wiki/Features)
-- The API documentation is now automated and can be accessed at http://localhost:8080/swagger-ui/index.html#/
+- The API documentation is now automated and can be accessed [here](http://localhost:8080/swagger-ui/index.html#/)
 
 ## Tech Stack 👨‍💻 👩‍💻 
 
