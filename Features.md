@@ -12,9 +12,8 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 ### Features
 
 - F9 - create the login page and connect it to the backend (Shidan)
-- F10 - implement the service method to get all themes
-- F11 - implement the controller method that exposes the endpoint to get all themes
-- F13 - create the service method and controller for a sing method, that increments the number of times played. Adjust the recommend method accordingly (Shidan)
+
+
 
 ## Implement Later ⏲️ 
 
@@ -45,3 +44,6 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 - F7 - implement and unit test the service method to be recommended an item that hasn't been said in a while, optionally by theme and itemType (Shidan)
 - F8 - implement the controller that exposes the endpoint to be recommended an Item (Shidan)
 - F12 - automate API documentation. Add language, chords, number of times played, and filter by language (Shidan)
+- F10 - implement the service method to get all themes (Shidan)
+- F11 - implement the controller method that exposes the endpoint to get all themes (Shidan)
+- F13 - create the service method and controller for a sing method, that increments the number of times played. Adjust the recommend method accordingly (Shidan)
