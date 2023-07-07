@@ -8,6 +8,7 @@ Behold: The features and tasks we plan on implementing! This is a simple and fle
 ### Tasks 
 
 - T7 - setup the frontend service to send requests to the backend with the JWT token attached in the header (Shidan)
+- T8 - test and cleanup the backend with Swagger UI 
 
 ### Features
 
