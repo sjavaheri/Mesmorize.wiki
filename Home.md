@@ -8,7 +8,7 @@ Welcome to the Mesmorize wiki! Here you can find all the details about our proje
 ## Tech Stack 👨‍💻 👩‍💻 
 
 - Backend: Java, Spring Boot with method level security at all API endpoints (OAuth2). See notes on Backend Development [here]()!
-- Frontend: Angular
+- Frontend: React (used to be Angular)
 - CI with GitHub Actions
 
 ## How to Contribute 🧠 💻 
